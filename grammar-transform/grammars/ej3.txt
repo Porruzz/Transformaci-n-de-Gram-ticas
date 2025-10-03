@@ -1,0 +1,4 @@
+S -> A B C | S uno
+A -> dos B C | ε
+B -> C tres | ε
+C -> cuatro B | ε

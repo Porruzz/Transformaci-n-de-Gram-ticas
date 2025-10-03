@@ -1,0 +1,6 @@
+S -> A B C | D E
+A -> dos B tres | ε
+B -> B cuatro C cinco | ε
+C -> seis A B | ε
+D -> uno A E | B
+E -> tres
